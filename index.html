@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Step</title>
+<meta name="description" content="Smart Step spots treadmill falls in senior fitness rooms and texts staff within seconds. A Girl Scout Gold Award project with the Corona Senior Center.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="Smart Step: fall alerts for senior fitness rooms">
+<meta property="og:description" content="AI fall detection that texts staff within seconds. Private by design, built for senior centers.">
+<meta property="og:image" content="assets/logo-full.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,800;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="#top" aria-label="Smart Step home">
+      <img class="logo-light" src="assets/logo-mark.png" alt="" width="40" height="43">
+      <img class="logo-dark" src="assets/logo-mark-white.png" alt="" width="40" height="43">
+      <img class="logo-light words" src="assets/logo-name.png" alt="Smart Step" width="150" height="21">
+      <img class="logo-dark words" src="assets/logo-name-white.png" alt="Smart Step" width="150" height="21">
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#demo">Live demo</a>
+      <a href="#centers">For senior centers</a>
+      <a href="#tips">Fall prevention tips</a>
+      <a href="#about">About</a>
+      <a class="btn small" href="#request">Bring it to your center</a>
+    </nav>
+    <div class="textsize" role="group" aria-label="Text size">
+      <span>Text size</span>
+      <button type="button" data-scale="1" aria-pressed="true">A</button>
+      <button type="button" data-scale="1.15" aria-pressed="false" class="lg">A</button>
+      <button type="button" data-scale="1.3" aria-pressed="false" class="xl">A</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero band">
+  <div class="hero-in">
+    <div class="hero-copy">
+      <h1>Every step on the treadmill, watched over.</h1>
+      <p class="lead">Smart Step spots a fall in a senior fitness room and texts staff within seconds, so no one is left on the floor waiting for help.</p>
+      <div class="actions">
+        <a class="btn" href="#demo">Try the live demo</a>
+        <a class="btn ghost" href="#centers">Bring Smart Step to your center</a>
+      </div>
+      <p class="fine">A Girl Scout Gold Award project with the Corona Senior Center in Corona, California.</p>
+    </div>
+    <figure class="hero-art" aria-label="Illustration: an older adult walks on a treadmill while a small wall camera watches the area.">
+      <svg viewBox="0 0 640 520" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--art-wall1)"/><stop offset="1" stop-color="var(--art-wall2)"/></linearGradient>
+          <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--brand-2)" stop-opacity=".55"/><stop offset="1" stop-color="var(--brand-2)" stop-opacity="0"/></linearGradient>
+          <clipPath id="card"><rect width="640" height="520" rx="32"/></clipPath>
+        </defs>
+        <g clip-path="url(#card)">
+          <rect width="640" height="520" fill="url(#wall)"/>
+          <rect x="390" y="70" width="190" height="150" rx="10" fill="var(--art-window)"/>
+          <path d="M390 160h190M485 70v150" stroke="var(--art-wall1)" stroke-width="8"/>
+          <rect y="402" width="640" height="118" fill="var(--art-floor)"/>
+          <path d="M0 402h640" stroke="var(--art-floor-edge)" stroke-width="4"/>
+          <!-- camera and its watch area -->
+          <path d="M92 92 L520 330 L520 440 L250 440 Z" fill="url(#beam)"/>
+          <g stroke="var(--brand-2)" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round" opacity=".9">
+            <path d="M96 96 L470 400"/><path d="M96 96 L380 410"/><path d="M96 96 L300 410"/><path d="M96 96 L540 360"/>
+          </g>
+          <rect x="40" y="58" width="74" height="44" rx="12" fill="var(--art-device)"/>
+          <rect x="40" y="58" width="74" height="14" rx="7" fill="var(--art-device-top)"/>
+          <circle cx="92" cy="86" r="11" fill="var(--art-lens)"/><circle cx="95" cy="83" r="3.5" fill="#fff" opacity=".8"/>
+          <circle cx="54" cy="88" r="4" fill="#5fd39a"/>
+          <!-- treadmill -->
+          <ellipse cx="330" cy="455" rx="230" ry="14" fill="var(--art-shadow)"/>
+          <path d="M488 446 L455 228" stroke="var(--art-tm)" stroke-width="16" stroke-linecap="round"/>
+          <rect x="410" y="200" width="100" height="44" rx="12" fill="var(--art-tm)"/>
+          <rect x="424" y="210" width="56" height="20" rx="5" fill="var(--art-screen)"/>
+          <path d="M455 236 L340 262" stroke="var(--art-tm-light)" stroke-width="9" stroke-linecap="round"/>
+          <rect x="110" y="420" width="400" height="34" rx="17" fill="var(--art-tm)"/>
+          <rect x="122" y="420" width="376" height="9" rx="4.5" fill="var(--art-tm-light)"/>
+          <circle cx="132" cy="437" r="9" fill="var(--art-tm-light)"/><circle cx="488" cy="437" r="9" fill="var(--art-tm-light)"/>
+          <!-- walker -->
+          <g transform="translate(305 420)">
+            <path d="M-6 -150 L-30 -78 L-40 -6" stroke="var(--art-pants-dark)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M-50 -4 h30 a8 8 0 0 1 0 12 h-34z" fill="var(--art-shoe)"/>
+            <path d="M-2 -150 L22 -84 L38 -8" stroke="var(--art-pants)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M30 -6 h32 a8 8 0 0 1 0 12 h-36z" fill="var(--art-shoe)"/>
+            <path d="M-26 -250 q24 -14 46 0 l8 104 q-30 14 -62 0z" fill="var(--art-shirt)"/>
+            <path d="M-4 -246 q4 52 -10 96" stroke="var(--art-shirt-edge)" stroke-width="4" fill="none"/>
+            <path d="M6 -236 L30 -186 L54 -176" stroke="var(--art-shirt)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <circle cx="58" cy="-175" r="8" fill="var(--art-skin)"/>
+            <rect x="-6" y="-266" width="14" height="20" rx="6" fill="var(--art-skin)"/>
+            <circle cx="4" cy="-288" r="26" fill="var(--art-skin)"/>
+            <path d="M-23 -284 q-2 -34 30 -32 q22 2 22 20 q-14 -10 -30 -6 q-8 4 -12 22z" fill="var(--art-hair)"/>
+            <path d="M14 -292 h14" stroke="var(--art-ink)" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="21" cy="-292" r="7" fill="none" stroke="var(--art-ink)" stroke-width="2.5"/>
+            <path d="M22 -274 q5 3 9 -1" stroke="var(--art-ink)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          </g>
+        </g>
+      </svg>
+      <figcaption class="alert-card" aria-hidden="true">
+        <span class="dot"></span>
+        <span><b>Treadmill 1</b><br>Walking normally · monitored</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="why band" aria-labelledby="why-h">
+  <div class="wrap">
+    <h2 id="why-h">Why minutes matter</h2>
+    <div class="stats">
+      <div class="stat"><b>1 in 4</b><p>adults 65 and older falls each year, and fewer than half tell their doctor.</p></div>
+      <div class="stat"><b>2×</b><p>Falling once doubles the chance of falling again.</p></div>
+      <div class="stat"><b>No. 1</b><p>Falls are the leading cause of injury death for adults 65 and older.</p></div>
+    </div>
+    <p class="why-note">On a treadmill, a fall is worse: the belt keeps moving, causing friction burns and a second impact. If the fitness room is empty, nobody may notice for minutes. Smart Step makes sure someone knows right away.</p>
+    <p class="source">Source: <a href="https://www.cdc.gov/falls/data-research/facts-stats/index.html">CDC, Facts About Older Adult Falls</a>; <a href="https://www.cdc.gov/falls/pdf/CDC-DIP_At-a-Glance_Falls_508.pdf">CDC, Older Adult Fall Prevention</a>.</p>
+  </div>
+</section>
+
+<section class="how band" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">How Smart Step works, step by step</h2>
+    <p class="sub">Scroll to climb the five steps from a fall to a helping hand.</p>
+    <div class="climb">
+      <div class="stage">
+        <svg id="stairs" viewBox="0 0 600 520" role="img" aria-label="A staircase of five steps: watch, see the body, decide, alert, respond. A figure climbs one step as each is explained.">
+          <defs>
+            <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--art-wall1)"/><stop offset="1" stop-color="var(--art-wall2)"/></linearGradient>
+          </defs>
+          <rect width="600" height="520" rx="28" fill="url(#sky2)"/>
+          <g id="beams" stroke="var(--brand-2)" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round" opacity=".8"></g>
+          <rect x="28" y="40" width="64" height="38" rx="10" fill="var(--art-device)"/>
+          <circle cx="74" cy="62" r="9" fill="var(--art-lens)"/><circle cx="40" cy="62" r="3.5" fill="#5fd39a"/>
+          <g id="treads"></g>
+          <g id="walker">
+            <g id="leg-back"><path d="M0 -54 L-4 -26 L-2 0" stroke="var(--art-pants-dark)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+            <g id="leg-front"><path d="M0 -54 L6 -28 L4 0" stroke="var(--art-pants)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+            <path d="M-12 -98 q12 -7 24 0 l3 46 q-15 7 -30 0z" fill="var(--art-shirt)"/>
+            <g id="arm"><path d="M2 -92 L8 -70 L14 -60" stroke="var(--art-shirt-edge)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+            <circle cx="2" cy="-112" r="13" fill="var(--art-skin)"/>
+            <path d="M-11 -110 q-1 -18 15 -17 q12 1 12 11 q-8 -5 -16 -3 q-4 2 -6 11z" fill="var(--art-hair)"/>
+            <circle cx="11" cy="-113" r="3.6" fill="none" stroke="var(--art-ink)" stroke-width="1.6"/>
+          </g>
+        </svg>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="step" data-i="0"><span class="num">1</span><div><h3>Watch</h3><p>A small camera and motion sensors watch the treadmill area. Members wear nothing and press nothing.</p></div></li>
+        <li class="step" data-i="1"><span class="num">2</span><div><h3>See the body, not the person</h3><p>The software finds 33 points on the body, such as shoulders, hips and knees. It works from that stick figure, not from faces or video.</p></div></li>
+        <li class="step" data-i="2"><span class="num">3</span><div><h3>Decide</h3><p>An AI model checks the stick figure many times a second. The fall position has to last a full second, so stretching or a quick stumble doesn't set it off.</p></div></li>
+        <li class="step" data-i="3"><span class="num">4</span><div><h3>Alert</h3><p>Every staff phone on duty gets a text naming the treadmill. Our goal: under 10 seconds from fall to text.</p></div></li>
+        <li class="step" data-i="4"><span class="num">5</span><div><h3>Respond</h3><p>Staff press Acknowledge, go straight there and stop the belt. Each response time is logged. Our goal: under 15 seconds to acknowledge.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="demo band" id="demo" aria-labelledby="demo-h">
+  <div class="wrap">
+    <h2 id="demo-h">Try it: live fall detection in your browser</h2>
+    <p class="sub">The same kind of model Smart Step uses, running on this page. Your camera picture never leaves your device.</p>
+    <div class="demo-grid">
+      <div class="screen">
+        <canvas id="demo-canvas" aria-label="Stick figure of the person being watched"></canvas>
+        <p class="status" id="demo-status" data-kind="idle" role="status">Ready</p>
+      </div>
+      <div class="panel">
+        <div class="modes" role="group" aria-label="Demo mode">
+          <button type="button" class="btn" id="btn-sample" aria-pressed="true">Watch a sample</button>
+          <button type="button" class="btn ghost" id="btn-camera" aria-pressed="false">Use my camera</button>
+        </div>
+        <div class="meter-box">
+          <div class="meter-head"><span>Fall probability</span><b id="meter-val">–</b></div>
+          <div class="meter"><div class="fill" id="meter-fill"></div><div class="tick" id="meter-thr" title="Alert line"></div></div>
+          <p class="meter-legend">The line marks where an alert starts. <span id="model-label">Loading model…</span></p>
+        </div>
+        <div class="phone" aria-live="polite">
+          <p class="phone-title">Staff phone</p>
+          <div class="msg" id="phone-msg" hidden>
+            <p><b>SMART STEP ALERT</b> <span class="msg-time"></span></p>
+            <p>Possible fall on Treadmill 1. Go now and stop the belt.</p>
+          </div>
+          <p class="phone-empty">No alerts</p>
+          <button type="button" class="btn alert" id="btn-ack" hidden>Acknowledge</button>
+        </div>
+        <ol class="log" id="demo-log" aria-label="Event log"></ol>
+        <button type="button" class="link-btn" id="btn-privacy" aria-pressed="false">Stick figure only (hide camera picture)</button>
+        <p class="note" id="demo-note">A sample walker on a treadmill stumbles and falls. Watch the fall probability rise and the alert go out.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="privacy band" id="privacy" aria-labelledby="priv-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="priv-h">Private by design</h2>
+      <p class="sub">A camera in a fitness room should earn trust. Smart Step keeps as little as it can.</p>
+    </div>
+    <ul class="checks">
+      <li><b>No recording.</b> Video is turned into a stick figure on the center's own computer and is not saved.</li>
+      <li><b>Nothing sent online</b> except the alert text itself.</li>
+      <li><b>No names in texts.</b> Alerts say only which treadmill and what time.</li>
+      <li><b>Clear signs</b> at the door, and members can choose to exercise while staff are in the room instead.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="results band" id="results" aria-labelledby="res-h">
+  <div class="wrap">
+    <h2 id="res-h">What we're measuring</h2>
+    <p class="sub" id="res-sub">These are our project goals. We'll post the measured results here after testing at the Corona Senior Center.</p>
+    <div class="goals" id="goals"></div>
+  </div>
+</section>
+
+<section class="compare band" id="compare" aria-labelledby="cmp-h">
+  <div class="wrap">
+    <h2 id="cmp-h">How fall detection options compare</h2>
+    <p class="sub">There's no single best tool. Each fits a different place and person.</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Option</th><th>Anything to wear or press?</th><th>Works if the person can't call for help?</th><th>Privacy</th><th>Best fit</th></tr></thead>
+        <tbody>
+          <tr><td>Help button pendant</td><td>Worn, and pressed to call</td><td>Only models with automatic fall detection</td><td>No camera</td><td>Living alone at home</td></tr>
+          <tr><td>Smartwatch fall detection</td><td>Worn and kept charged</td><td>Yes, when worn with the feature on</td><td>No camera</td><td>Active adults who already wear one</td></tr>
+          <tr><td>Radar room sensor</td><td>Nothing</td><td>Yes, within that room</td><td>No images</td><td>Bedrooms and bathrooms in senior living</td></tr>
+          <tr><td>Pressure mat or bed sensor</td><td>Nothing</td><td>Only where the mat is</td><td>No images</td><td>Beside a bed or chair</td></tr>
+          <tr class="ours"><td>Smart Step</td><td>Nothing</td><td>Yes, in the treadmill area</td><td>Stick figure only, processed on site</td><td>Fitness rooms with treadmills</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="centers band" id="centers" aria-labelledby="ctr-h">
+  <div class="wrap">
+    <h2 id="ctr-h">Bring Smart Step to your senior center</h2>
+    <p class="sub">Everything we built is free to reuse: the parts list, the software, and the training for staff and members.</p>
+    <div class="kit">
+      <div class="parts">
+        <h3>Parts list</h3>
+        <div class="scroll">
+          <table id="parts"><thead><tr><th>Part</th><th>What it does</th><th class="num">Est. cost</th></tr></thead><tbody></tbody><tfoot></tfoot></table>
+        </div>
+        <p class="fine">Estimates from our 2026 project plan. You'll also need a laptop or small computer to run the software.</p>
+      </div>
+      <div class="docs">
+        <h3>Guides and training</h3>
+        <ul class="doc-list" id="docs"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tips band" id="tips" aria-labelledby="tips-h">
+  <div class="wrap">
+    <h2 id="tips-h">Fall prevention tips for seniors and families</h2>
+    <p class="sub">Many falls can be prevented. Four things you can do, from the CDC:</p>
+    <div class="tip-grid">
+      <div class="tip"><h3>Speak up</h3><p>Tell your doctor about any fall, even a small one. Ask your doctor or pharmacist to review all your medicines, including ones bought without a prescription.</p></div>
+      <div class="tip"><h3>Keep moving</h3><p>Exercise that builds leg strength and balance lowers your chance of falling. Classes like Tai Chi can help.</p></div>
+      <div class="tip"><h3>Check eyes and feet</h3><p>Get an eye exam once a year and update your glasses. Wear snug shoes with non-slip soles.</p></div>
+      <div class="tip"><h3>Make home safer</h3><p>Clear clutter and cords, add brighter lights and night lights, and put grab bars in the bathroom.</p></div>
+    </div>
+    <div class="tread">
+      <h3>On the treadmill</h3>
+      <ol>
+        <li><b>Clip the safety key</b> to your clothes. If you fall, it pulls out and stops the belt.</li>
+        <li><b>Straddle the belt</b> on the side rails, then start at the slowest speed.</li>
+        <li><b>Look ahead,</b> not at your feet, and stop if you feel dizzy or short of breath.</li>
+        <li><b>Never step off a moving belt.</b> Press Stop and wait until it stands still.</li>
+      </ol>
+    </div>
+    <p class="source">Sources: <a href="https://www.cdc.gov/steadi/pdf/steadi-brochure-stayindependent-508.pdf">CDC STEADI, Stay Independent</a>; <a href="https://www.consumerreports.org/health/treadmills/how-to-stay-safe-on-a-treadmill-a1909564642/">Consumer Reports, How to Stay Safe on a Treadmill</a>.</p>
+  </div>
+</section>
+
+<section class="about band" id="about" aria-labelledby="about-h">
+  <div class="wrap two">
+    <div class="logo-tile"><img src="assets/logo-full.png" alt="Smart Step logo: a shield shaped like the letter S" width="530" height="453"></div>
+    <div>
+      <h2 id="about-h">About the project</h2>
+      <p>Smart Step is Ava George's Girl Scout Gold Award project, built with a volunteer team and the staff of the Corona Senior Center in Corona, California.</p>
+      <p>I started Smart Step after seeing how serious falls can be for older adults in my own family. Exercise keeps people strong and independent, and I wanted the fitness room to be a place where everyone can work out with confidence.</p>
+      <p>Alongside the technology, we train staff to respond to alerts and teach members simple ways to prevent falls, so the project keeps helping long after it's finished.</p>
+    </div>
+  </div>
+</section>
+
+<section class="request band" id="request" aria-labelledby="req-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="req-h">Interested in Smart Step?</h2>
+      <p class="sub">Senior centers, gyms, families and teachers: tell us what you need and we'll send the guides and help you get started.</p>
+      <ul class="gets">
+        <li>The parts list and setup guide</li>
+        <li>Staff training slides and a mock fall drill</li>
+        <li>The "Stay Steady" talk for members</li>
+        <li>Help over email while you set it up</li>
+      </ul>
+      <p class="contact" id="contact-line"></p>
+    </div>
+    <form id="req-form" novalidate>
+      <label for="f-name">Your name</label>
+      <input id="f-name" name="name" autocomplete="name" required>
+      <label for="f-email">Email</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required>
+      <label for="f-org">Organization (optional)</label>
+      <input id="f-org" name="organization" autocomplete="organization">
+      <label for="f-msg">How can we help?</label>
+      <textarea id="f-msg" name="message" rows="4" required></textarea>
+      <button class="btn" type="submit">Send</button>
+      <p class="form-msg" id="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot band">
+  <div class="wrap foot-in">
+    <div>
+      <img src="assets/logo-words-white.png" alt="Smart Step: Senior Safety and AI Detection" width="260" height="57">
+      <p class="fine">Smart Step is a student prototype, not a medical device. In an emergency, call 911.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#how">How it works</a><a href="#demo">Live demo</a><a href="#centers">For senior centers</a>
+      <a href="#tips">Fall prevention tips</a><a href="#about">About</a><a href="#request">Contact</a>
+    </nav>
+  </div>
+  <p class="wrap fine copy">© <span id="year">2026</span> Smart Step · A Girl Scout Gold Award project</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script type="module" src="js/demo.js"></script>
+</body>
+</html>
