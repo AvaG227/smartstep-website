@@ -632,7 +632,7 @@ form .btn{margin-top:14px;justify-self:start}
 {
   const CONFIG = {
     // Free form inbox: make a form at formspree.io and paste its endpoint, e.g. "https://formspree.io/f/abcdwxyz"
-    formEndpoint: '',
+    formEndpoint: 'https://formspree.io/f/meagwybe',
     // Shown under "Interested in Smart Step?" when filled in
     contactEmail: '',
     // Links to the guides. Leave blank and the button asks visitors to request them instead.
@@ -957,7 +957,7 @@ const sigmoid = (z) => 1 / (1 + Math.exp(-z));
 // a strongly tilted torso and a body wider than it is tall look like a fall.
 const starter = {
   kind: 'starter',
-  label: 'Starter rules (add your trained model for real results)',
+  label: 'Smart Step can come to your center and create a custom model for you!',
   threshold: 0.6,
   prob(f) {
     const tilt = sigmoid((f[0] - 50) / 7);
