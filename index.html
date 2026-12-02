@@ -632,7 +632,7 @@ form .btn{margin-top:14px;justify-self:start}
 {
   const CONFIG = {
     // Free form inbox: make a form at formspree.io and paste its endpoint, e.g. "https://formspree.io/f/abcdwxyz"
-    formEndpoint: 'https://formspree.io/f/meagwybe',
+    formEndpoint: '',
     // Shown under "Interested in Smart Step?" when filled in
     contactEmail: '',
     // Links to the guides. Leave blank and the button asks visitors to request them instead.
@@ -957,7 +957,7 @@ const sigmoid = (z) => 1 / (1 + Math.exp(-z));
 // a strongly tilted torso and a body wider than it is tall look like a fall.
 const starter = {
   kind: 'starter',
-  label: 'Smart Step can come to your center and create a custom model for you!',
+  label: 'Starter rules (add your trained model for real results)',
   threshold: 0.6,
   prob(f) {
     const tilt = sigmoid((f[0] - 50) / 7);
@@ -1287,5 +1287,9 @@ watcher.observe(canvas);
 if (reduce) ui.note.textContent = 'Press "Watch a sample" to see a simulated fall being detected.';
 window.addEventListener('resize', () => { if (!running) drawScene(samplePose(1.2), 0.02, false, 0); });
 </script>
+
+<!-- Smart Step voice assistant (ElevenLabs). It appears as a button in the bottom-right corner. -->
+<elevenlabs-convai agent-id="agent_1301m8t68hcves5asdsv1xeeavpz"></elevenlabs-convai>
+<script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
 </body>
 </html>
